@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eaa-webs.github.io/EAA.webs/sitemap.xml
