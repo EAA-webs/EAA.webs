@@ -2,15 +2,20 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta name="google-site-verification" content="D6Y7W4LGx-kXPTo097-I_l6rUfkFgq58g6yBi0ofHIQ" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="En EAA.webs creamos páginas web profesionales para empresas de todos los sectores. Diseños modernos, adaptables a móviles y optimizados para Google.">
+    <title>EAA.webs | Diseño de páginas web para empresas</title>
+
+    <meta name="description" content="En EAA.webs creamos páginas web profesionales para empresas de todos los sectores. Diseños modernos, adaptables a móviles y optimizados para Google.">
 
     <meta name="author" content="EAA.webs">
 
-    <title>EAA.webs | Diseño de páginas web para negocios</title>
+    <meta name="google-site-verification" content="D6Y7W4LGx-kXPTo097-I_l6rUfkFgq58g6yBi0ofHIQ">
+
+    <meta name="theme-color" content="#10131b">
+
+    <link rel="canonical" href="https://eaa-webs.github.io/EAA.webs/">
 
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -18,308 +23,398 @@
 <body>
 
     <!-- CABECERA -->
-    <header class="cabecera" id="inicio">
+    <header class="cabecera">
+        <div class="contenedor navegacion">
 
-        <a href="#inicio" class="logo">EAA<span>.webs</span></a>
+            <a href="#inicio" class="logo">EAA<span>.webs</span></a>
 
-        <button class="menu-movil" id="menuMovil"
-            aria-label="Abrir menú" aria-expanded="false">
-            ☰
-        </button>
+            <button
+                class="boton-menu"
+                id="menuMovil"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="menuNavegacion">
+                ☰
+            </button>
 
-        <nav id="menuNavegacion">
-            <a href="#inicio">Inicio</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#proyectos">Proyectos</a>
-            <a href="#contacto">Contacto</a>
-            <a href="#preguntas">Preguntas frecuentes</a>
-        </nav>
+            <nav class="menu" id="menuNavegacion">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#preguntas">FAQ</a>
+            </nav>
 
+        </div>
     </header>
 
 
     <main>
 
         <!-- INICIO -->
-        <section class="hero">
+        <section class="hero" id="inicio">
+            <div class="contenedor hero-contenido">
 
-            <p class="etiqueta">DISEÑO WEB PROFESIONAL</p>
+                <span class="etiqueta">DISEÑO WEB PROFESIONAL</span>
 
-           <h1>Diseño de páginas web profesionales para empresas</h1>
+                <h1>Diseño de páginas web profesionales para empresas</h1>
 
-            <p>
-                Diseñamos páginas web que impulsan negocios,
-                transmiten confianza y destacan en Internet.
-            </p>
+                <p>
+                    Diseñamos páginas web modernas, atractivas y adaptables
+                    para ayudar a empresas y negocios a destacar en Internet.
+                </p>
 
-            <a href="#proyectos" class="boton">
-                Ver proyectos
-            </a>
+                <div class="hero-botones">
+                    <a href="#proyectos" class="boton boton-principal">
+                        Ver proyectos
+                    </a>
 
+                    <a href="#contacto" class="boton boton-secundario">
+                        Solicitar información
+                    </a>
+                </div>
+
+                <div class="hero-decoracion">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
         </section>
 
 
         <!-- SERVICIOS -->
-        <section class="servicios" id="servicios">
+        <section class="seccion" id="servicios">
+            <div class="contenedor">
 
-            <p class="etiqueta">QUÉ HACEMOS</p>
-
-            <h2>Servicios de diseño web profesional para empresas</h2>
-
-            <div class="servicios-grid">
-
-                <article class="servicio">
-                    <div class="icono">✦</div>
-                    <h3>Diseño web profesional</h3>
+                <div class="encabezado-seccion">
+                    <span class="etiqueta">QUÉ HACEMOS</span>
+                    <h2>Servicios de diseño web profesional para empresas</h2>
                     <p>
-                       Creamos páginas web modernas y personalizadas que reflejan la identidad de cada empresa y transmiten confianza a sus clientes.
+                        Soluciones digitales pensadas para mejorar la
+                        presencia online de tu empresa.
                     </p>
-                </article>
+                </div>
 
-                <article class="servicio">
-                    <div class="icono">▣</div>
-                    <h3>Diseño adaptable</h3>
-                    <p>
-                       Desarrollamos webs que se adaptan a móviles, tablets y ordenadores para ofrecer una experiencia cómoda en cualquier dispositivo.
-                    </p>
-                </article>
+                <div class="rejilla-servicios">
 
-                <article class="servicio">
-                    <div class="icono">⌕</div>
-                    <h3>Optimización SEO</h3>
-                    <p>
-                       Preparamos la estructura y el contenido de tu web para facilitar que Google comprenda tus páginas y pueda mostrarlas en sus resultados.
-                    </p>
-                </article>
+                    <article class="tarjeta servicio">
+                        <div class="icono">✦</div>
+                        <h3>Diseño web profesional</h3>
+                        <p>
+                            Creamos páginas web modernas y personalizadas
+                            que reflejan la identidad de cada empresa y
+                            transmiten confianza a sus clientes.
+                        </p>
+                    </article>
 
-                <article class="servicio">
-                    <div class="icono">⌕</div>
-                    <h3>Optimización SEO</h3>
-                    <p>
-                        Organizamos el contenido para facilitar
-                        que los buscadores entiendan tu página.
-                    </p>
-                </article>
+                    <article class="tarjeta servicio">
+                        <div class="icono">▣</div>
+                        <h3>Diseño adaptable</h3>
+                        <p>
+                            Desarrollamos webs que se adaptan a móviles,
+                            tablets y ordenadores para ofrecer una
+                            experiencia cómoda en cualquier dispositivo.
+                        </p>
+                    </article>
 
+                    <article class="tarjeta servicio">
+                        <div class="icono">⌕</div>
+                        <h3>Optimización SEO</h3>
+                        <p>
+                            Preparamos la estructura y el contenido de tu
+                            web para facilitar que Google comprenda tus
+                            páginas y pueda mostrarlas en sus resultados.
+                        </p>
+                    </article>
+
+                </div>
             </div>
-
         </section>
 
 
-       <section id="proyectos" class="proyectos">
-    <div class="contenedor">
+        <!-- PROYECTOS -->
+        <section class="seccion seccion-alternativa" id="proyectos">
+            <div class="contenedor">
 
-        <h2>Proyectos de diseño web realizados por EAA.webs</h2>
-
-        <div class="contenedor-proyectos">
-
-            <!-- Proyecto NOVA DIGITAL -->
-            <article class="proyecto">
-                <img
-                    src="imagenes/1.png"
-                    alt="Diseño de página web profesional para NOVA DIGITAL"
-                >
-
-                <h3>NOVA DIGITAL</h3>
-
-                <p>
-                    Diseño web moderno y profesional para una marca digital.
-                </p>
-
-                <a
-                    href="https://eaa-webs.github.io/nova-digital-web/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Ver proyecto
-                </a>
-            </article>
-
-            <!-- Proyecto CAFÉ CENTRAL -->
-            <article class="proyecto">
-                <img
-                    src="imagenes/2.png"
-                    alt="Diseño de página web para CAFÉ CENTRAL, cafetería moderna"
-                >
-
-                <h3>CAFÉ CENTRAL</h3>
-
-                <p>
-                    Diseño web elegante para una cafetería.
-                </p>
-
-                <a
-                    href="https://eaa-webs.github.io/cafe-central-2-web/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Ver proyecto
-                </a>
-            </article>
-
-        </div>
-    </div>
-</section>
-        
-       <!-- VALORES -->
-        <section class="valores">
-
-            <p class="etiqueta">NUESTRA FILOSOFÍA</p>
-
-           <h2>¿Por qué elegir EAA.webs?</h2>
-
-            <div class="valores-grid">
-
-                <article class="valor">
-                    <h3>Diseño profesional</h3>
+                <div class="encabezado-seccion">
+                    <span class="etiqueta">NUESTRO TRABAJO</span>
+                    <h2>Proyectos de diseño web realizados por EAA.webs</h2>
                     <p>
-                        Creamos páginas web modernas y atractivas que transmiten la identidad y profesionalidad de tu empresa.
+                        Descubre algunos de nuestros proyectos de diseño web.
                     </p>
-                </article>
+                </div>
 
-                <article class="valor">
-                    <h3>Experiencia intuitiva</h3>
-                    <p>
-                       Diseñamos webs fáciles de navegar para que tus clientes encuentren rápidamente lo que buscan.
-                    </p>
-                </article>
+                <div class="rejilla-proyectos">
 
-                <article class="valor">
-                    <h3>Adaptación a cualquier dispositivo</h3>
-                    <p>
-                        Tu página web se verá y funcionará correctamente en móviles, tablets y ordenadores.
-                    </p>
-                </article>
+                    <!-- NOVA DIGITAL -->
+                    <article class="tarjeta proyecto">
 
+                        <a
+                            href="https://eaa-webs.github.io/nova-digital-web/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Ver proyecto NOVA DIGITAL">
+
+                            <img
+                                src="imagenes/1.png"
+                                alt="Diseño de página web profesional para NOVA DIGITAL"
+                                loading="lazy">
+                        </a>
+
+                        <div class="proyecto-contenido">
+                            <span class="etiqueta">PROYECTO 01</span>
+                            <h3>NOVA DIGITAL</h3>
+                            <p>
+                                Diseño web moderno y profesional para una
+                                marca digital.
+                            </p>
+
+                            <a
+                                href="https://eaa-webs.github.io/nova-digital-web/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="enlace-proyecto">
+                                Ver proyecto →
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CAFÉ CENTRAL -->
+                    <article class="tarjeta proyecto">
+
+                        <a
+                            href="https://eaa-webs.github.io/cafe-central-2-web/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Ver proyecto CAFÉ CENTRAL">
+
+                            <img
+                                src="imagenes/2.png"
+                                alt="Diseño de página web para CAFÉ CENTRAL, cafetería moderna"
+                                loading="lazy">
+                        </a>
+
+                        <div class="proyecto-contenido">
+                            <span class="etiqueta">PROYECTO 02</span>
+                            <h3>CAFÉ CENTRAL</h3>
+                            <p>
+                                Diseño web elegante y atractivo para una
+                                cafetería.
+                            </p>
+
+                            <a
+                                href="https://eaa-webs.github.io/cafe-central-2-web/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="enlace-proyecto">
+                                Ver proyecto →
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
             </div>
-
         </section>
 
+
+        <!-- POR QUÉ ELEGIRNOS -->
+        <section class="seccion" id="nosotros">
+            <div class="contenedor">
+
+                <div class="encabezado-seccion">
+                    <span class="etiqueta">NUESTRO COMPROMISO</span>
+                    <h2>¿Por qué elegir EAA.webs?</h2>
+                    <p>
+                        Cuidamos cada detalle para crear experiencias
+                        digitales claras, modernas y funcionales.
+                    </p>
+                </div>
+
+                <div class="rejilla-servicios">
+
+                    <article class="tarjeta valor">
+                        <div class="icono">✧</div>
+                        <h3>Diseño profesional</h3>
+                        <p>
+                            Creamos páginas web modernas y atractivas que
+                            transmiten la identidad y profesionalidad de
+                            tu empresa.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta valor">
+                        <div class="icono">◎</div>
+                        <h3>Experiencia intuitiva</h3>
+                        <p>
+                            Diseñamos webs fáciles de navegar para que tus
+                            clientes encuentren rápidamente lo que buscan.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta valor">
+                        <div class="icono">▣</div>
+                        <h3>Adaptación a cualquier dispositivo</h3>
+                        <p>
+                            Tu página web se verá y funcionará correctamente
+                            en móviles, tablets y ordenadores.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
 
 
         <!-- CONTACTO -->
-        <section class="contacto" id="contacto">
+        <section class="seccion seccion-alternativa" id="contacto">
+            <div class="contenedor">
 
-            <p class="etiqueta">HABLEMOS DE TU PROYECTO</p>
+                <div class="encabezado-seccion">
+                    <span class="etiqueta">HABLEMOS</span>
+                    <h2>Cuéntanos tu proyecto</h2>
+                    <p>
+                        Explícanos qué necesitas y nos pondremos en contacto
+                        contigo.
+                    </p>
+                </div>
 
-            <h2>Cuéntanos qué necesitas</h2>
+                <form class="formulario" id="formularioPresupuesto">
 
-            <p>
-                Solicita información para crear la página web
-                de tu negocio o proyecto.
-            </p>
+                    <div class="campo">
+                        <label for="nombreNegocio">Nombre de la empresa</label>
+                        <input
+                            type="text"
+                            id="nombreNegocio"
+                            name="nombreNegocio"
+                            placeholder="Nombre de tu empresa"
+                            required>
+                    </div>
 
-            <form id="formularioPresupuesto">
+                    <div class="campo">
+                        <label for="tipoWeb">¿Qué tipo de web necesitas?</label>
+                        <select id="tipoWeb" name="tipoWeb" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="Web corporativa">Web corporativa</option>
+                            <option value="Tienda online">Tienda online</option>
+                            <option value="Web para restaurante">Web para restaurante</option>
+                            <option value="Portfolio">Portfolio</option>
+                            <option value="Otro proyecto">Otro proyecto</option>
+                        </select>
+                    </div>
 
-                <label for="nombreNegocio">
-                    Nombre de tu negocio
-                </label>
+                    <div class="campo">
+                        <label for="descripcion">Cuéntanos tu idea</label>
+                        <textarea
+                            id="descripcion"
+                            name="descripcion"
+                            rows="5"
+                            placeholder="Describe brevemente tu proyecto..."
+                            required></textarea>
+                    </div>
 
-                <input type="text"
-                    id="nombreNegocio"
-                    placeholder="Ej. Mi cafetería"
-                    required>
+                    <button type="submit" class="boton boton-principal">
+                        Enviar solicitud
+                    </button>
 
-                <label for="tipoWeb">
-                    ¿Qué tipo de web necesitas?
-                </label>
+                    <p class="nota-formulario">
+                        Se abrirá tu aplicación de correo para que puedas
+                        revisar y enviar tu solicitud.
+                    </p>
 
-                <select id="tipoWeb" required>
-                    <option value="">Selecciona una opción</option>
-                    <option value="Web corporativa">Web corporativa</option>
-                    <option value="Tienda online">Tienda online</option>
-                    <option value="Portfolio">Portfolio</option>
-                    <option value="Otra">Otra</option>
-                </select>
+                </form>
 
-                <label for="descripcion">
-                    Cuéntanos qué necesitas
-                </label>
+                <p class="correo-contacto">
+                    También puedes escribirnos a:
+                    <a href="mailto:eaa.webs@gmail.com">
+                        eaa.webs@gmail.com
+                    </a>
+                </p>
 
-                <textarea id="descripcion"
-                    rows="5"
-                    placeholder="Describe brevemente tu proyecto..."
-                    required></textarea>
-
-                <button type="submit">
-                    Solicitar información
-                </button>
-
-            </form>
-
-            <p class="correo">
-                También puedes escribirnos a:
-                eaa.webs@gmail.com
-            </p>
-
+            </div>
         </section>
 
 
         <!-- PREGUNTAS FRECUENTES -->
-        <section class="faq" id="preguntas">
+        <section class="seccion" id="preguntas">
+            <div class="contenedor">
 
-            <p class="etiqueta">RESOLVEMOS TUS DUDAS</p>
-
-            <h2>Preguntas frecuentes</h2>
-
-            <div class="faq-contenedor">
-
-                <details>
-                    <summary>
-                        ¿Cuánto cuesta crear una página web?
-                    </summary>
+                <div class="encabezado-seccion">
+                    <span class="etiqueta">FAQ</span>
+                    <h2>Preguntas frecuentes</h2>
                     <p>
-                        El precio depende del tipo de proyecto,
-                        sus secciones y las funcionalidades necesarias.
+                        Resolvemos algunas de las dudas más habituales.
                     </p>
-                </details>
+                </div>
 
-                <details>
-                    <summary>
-                        ¿Cuánto tiempo se tarda?
-                    </summary>
-                    <p>
-                        Depende de la complejidad de la página
-                        y del contenido necesario.
-                    </p>
-                </details>
+                <div class="preguntas">
 
-                <details>
-                    <summary>
-                        ¿Las páginas funcionan en móviles?
-                    </summary>
-                    <p>
-                        Sí, diseñamos páginas adaptables a móviles,
-                        tablets y ordenadores.
-                    </p>
-                </details>
+                    <details>
+                        <summary>¿Qué tipo de páginas web diseñáis?</summary>
+                        <p>
+                            Creamos páginas web corporativas, portfolios,
+                            webs para negocios y otros proyectos digitales.
+                        </p>
+                    </details>
 
-                <details>
-                    <summary>
-                        ¿Se puede modificar la web después?
-                    </summary>
-                    <p>
-                        Sí, una página web puede actualizarse
-                        para incorporar nuevos contenidos y mejoras.
-                    </p>
-                </details>
+                    <details>
+                        <summary>¿Las páginas web se adaptan a móviles?</summary>
+                        <p>
+                            Sí. Trabajamos con diseños adaptables para que
+                            las páginas puedan visualizarse en móviles,
+                            tablets y ordenadores.
+                        </p>
+                    </details>
 
+                    <details>
+                        <summary>¿Las páginas web incluyen SEO?</summary>
+                        <p>
+                            Podemos preparar la estructura, los títulos,
+                            las descripciones y otros elementos básicos
+                            para facilitar la comprensión de la web por
+                            los buscadores.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>¿Cómo puedo solicitar información?</summary>
+                        <p>
+                            Puedes utilizar el formulario de contacto o
+                            escribirnos directamente a eaa.webs@gmail.com.
+                        </p>
+                    </details>
+
+                </div>
             </div>
-
         </section>
 
     </main>
 
 
     <!-- PIE DE PÁGINA -->
-    <footer>
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
 
-        <a href="#inicio" class="logo">EAA<span>.webs</span></a>
+            <a href="#inicio" class="logo">EAA<span>.webs</span></a>
 
-        <p>Diseñamos páginas web que impulsan negocios.</p>
+            <p>
+                Diseñamos páginas web que impulsan negocios.
+            </p>
 
-        <p>© 2026 EAA.webs · Portfolio de diseño web</p>
+            <a href="mailto:eaa.webs@gmail.com">
+                eaa.webs@gmail.com
+            </a>
 
+            <p class="copyright">
+                © <span id="anio"></span> EAA.webs. Todos los derechos reservados.
+            </p>
+
+        </div>
     </footer>
 
 
